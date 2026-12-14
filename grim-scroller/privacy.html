@@ -1,0 +1,247 @@
+<!doctype html>
+<!-- Grim Scroller's policy, hosted beside JobLock's. Source of truth for the wording is Reap/docs/APPLE_REQUEST.md §3–4; change both together. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Grim Scroller</title>
+<meta name="description" content="No account, and your Screen Time data never leaves your iPhone. What Grim Scroller keeps on your phone, the anonymous usage statistics it sends, and what the subscription check sends.">
+<style>
+  :root {
+    --brand: #1562E0;
+    --brand-surface: #E8F1FD;
+    --ink: #1C1A22;
+    --ink-secondary: #55505E;
+    --bg: #FFFFFF;
+    --surface: #F2EFF8;
+    --border: #DED8EA;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --brand: #6FA6FF;
+      --brand-surface: #13213A;
+      --ink: #ECEAF1;
+      --ink-secondary: #A8A3B3;
+      --bg: #121117;
+      --surface: #1C1A24;
+      --border: #2C2936;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 0 20px 96px;
+    background: var(--bg);
+    color: var(--ink);
+    font: 17px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+          Helvetica, Arial, sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; }
+  header { padding: 56px 0 8px; }
+  .eyebrow {
+    display: inline-block;
+    padding: 6px 14px;
+    border-radius: 999px;
+    background: var(--brand-surface);
+    color: var(--brand);
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    text-decoration: none;
+  }
+  h1 {
+    font-size: clamp(30px, 6vw, 40px);
+    line-height: 1.12;
+    letter-spacing: -0.02em;
+    margin: 20px 0 6px;
+  }
+  .updated { color: var(--ink-secondary); font-size: 15px; margin: 0; }
+  h2 {
+    font-size: 21px;
+    letter-spacing: -0.01em;
+    margin: 44px 0 12px;
+    padding-top: 20px;
+    border-top: 1px solid var(--border);
+  }
+  a { color: var(--brand); text-underline-offset: 2px; }
+  ul { padding-left: 22px; }
+  li { margin: 8px 0; }
+  strong { font-weight: 650; }
+  .callout {
+    background: var(--brand-surface);
+    border-radius: 16px;
+    padding: 22px 24px;
+    margin: 28px 0 8px;
+  }
+  .callout p:first-child { margin-top: 0; }
+  .callout p:last-child { margin-bottom: 0; }
+  .lede { font-size: 19px; }
+  table { width: 100%; border-collapse: collapse; margin: 18px 0; font-size: 15.5px; }
+  th, td { text-align: left; padding: 11px 12px; border-bottom: 1px solid var(--border); vertical-align: top; }
+  th { font-weight: 650; }
+  .scroll { overflow-x: auto; }
+  footer {
+    margin-top: 56px;
+    padding-top: 24px;
+    border-top: 1px solid var(--border);
+    color: var(--ink-secondary);
+    font-size: 15px;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <a class="eyebrow" href="/grim-scroller/support">← Grim Scroller</a>
+  <h1>Privacy Policy</h1>
+  <p class="updated">Last updated 13 December 2026</p>
+</header>
+
+<div class="callout">
+  <p class="lede"><strong>Your Screen Time data never leaves your iPhone.</strong></p>
+  <p>Grim Scroller has no account and no sign-in. Which apps you lock, how
+  long you spend in them, your streak and your passes all stay on your phone.
+  Delete the app and they are gone.</p>
+  <p>Two things do leave the phone, and neither is your Screen Time data:</p>
+  <ul>
+    <li>anonymous usage statistics, sent to PostHog, so we can see where setup
+    loses people and how many come back each week.
+    <a href="#analytics">Exactly what, below.</a></li>
+    <li>to check your subscription, the app sends RevenueCat an anonymous app
+    user ID and your App Store purchase receipt.
+    <a href="#purchases">Details below.</a></li>
+  </ul>
+</div>
+
+<p>Grim Scroller ("the app") is made by Jack Flickinger ("we", "us"). This page
+explains what the app keeps, what it sends and to whom, and which permissions
+it asks for.</p>
+
+<h2>What Grim Scroller does not do</h2>
+<ul>
+  <li>It has no account, so we don't know who you are.</li>
+  <li>It has no server of its own. The two services it uses are named below.</li>
+  <li>It shows no ads and uses no advertising or cross-app tracking. It never
+  reads your device's advertising identifier.</li>
+  <li>It doesn't sell or rent your information to anyone.</li>
+</ul>
+
+<h2>Screen Time</h2>
+<p>Grim Scroller uses Apple's Screen Time technology to lock the apps you
+choose and to show you how much time you spend on your phone.</p>
+<ul>
+  <li><strong>Your app choices are hidden from us.</strong> When you pick apps
+  to lock, Apple gives the app only coded tokens. The app can't turn them into
+  app names, and neither can we.</li>
+  <li><strong>Your screen time numbers stay on your phone.</strong> They are
+  shown inside a part of the app that Apple keeps sealed off. The app's own
+  code can't read them, and they are never sent anywhere.</li>
+  <li>You can turn off the app's Screen Time access at any time in
+  <strong>Settings &gt; Screen Time</strong>, or by deleting the app.</li>
+</ul>
+
+<h2>What stays on your phone</h2>
+<p>The app saves this on your iPhone so it can work, and nowhere else:</p>
+<ul>
+  <li>your setup answers (age range, how you heard about the app, what you
+  want from it, your estimate of your daily phone time),</li>
+  <li>your difficulty, streak goal and challenge choices,</li>
+  <li>your passes, walk-aways and streak,</li>
+  <li>whether your apps should be locked, and your notification schedule.</li>
+</ul>
+<p>The pact you sign during setup is drawn on screen and not saved. Anything
+you type during a challenge is not saved or sent. Some setup answers are also
+part of the usage statistics described next.</p>
+
+<h2 id="analytics">Usage statistics (PostHog)</h2>
+<p>The app sends anonymous usage statistics to
+<a href="https://posthog.com">PostHog</a>, a product analytics service, to
+answer two questions: which setup screens people give up on, and how many
+people keep using the app from week to week. PostHog receives:</p>
+<ul>
+  <li>a random ID created for your install, not linked to your name, email or
+  Apple ID,</li>
+  <li>which setup screens you reached, whether you allowed Screen Time access,
+  when you finished setup, which subscription screens you saw, whether a
+  purchase went through, and when you open the app,</li>
+  <li>your setup answers: age range, how you heard about the app, what you want
+  from it, your estimate of your daily phone time, and the difficulty you
+  picked,</li>
+  <li>basic device details, such as the iPhone model, iOS version and app
+  version.</li>
+</ul>
+<p>PostHog does not receive your Screen Time data, which apps you lock, your
+camera, or anything you type. The app tells PostHog not to work out your
+location, and our PostHog project discards IP addresses. PostHog's privacy
+policy is at <a href="https://posthog.com/privacy">posthog.com/privacy</a>.</p>
+
+<h2 id="purchases">Subscriptions (RevenueCat and Apple)</h2>
+<p>Purchases are handled by Apple. The app uses
+<a href="https://www.revenuecat.com">RevenueCat</a> to check whether your
+subscription is active. To do that, RevenueCat receives:</p>
+<ul>
+  <li>a random ID created for your install, not linked to your name, email or
+  Apple ID, and</li>
+  <li>your App Store purchase receipt (what you bought, and when).</li>
+</ul>
+<p>RevenueCat does not receive any Screen Time data or anything you type.
+RevenueCat's privacy policy is at
+<a href="https://www.revenuecat.com/privacy">revenuecat.com/privacy</a>. Apple
+handles your payment details; we never see them. Apple's privacy policy is at
+<a href="https://www.apple.com/legal/privacy/">apple.com/legal/privacy</a>.</p>
+
+<h2>Permissions, and what each one is for</h2>
+<div class="scroll">
+<table>
+  <tr><th>Permission</th><th>What it is for</th></tr>
+  <tr><td>Screen Time</td><td>Locking the apps you choose, and showing your
+  own screen time inside the app.</td></tr>
+  <tr><td>Notifications</td><td>Reminders, such as a pass about to end, and the
+  notification you tap to open the app from a locked app. All are scheduled on
+  your phone; none come from a server.</td></tr>
+  <tr><td>Camera</td><td>Only during the "Video call" challenge, which shows
+  your own face on screen. Nothing is recorded, saved or sent. If you say no,
+  the challenge works without it.</td></tr>
+  <tr><td>Microphone</td><td>Never used. iOS lists it because of the camera
+  software the app includes; the video call challenge runs with the microphone
+  off.</td></tr>
+</table>
+</div>
+
+<h2>Deleting your data</h2>
+<p>Deleting the app deletes everything it kept on your phone, and stops
+anything more being sent. The records PostHog and RevenueCat hold are filed
+under random IDs that aren't linked to you, so we usually can't tell which are
+yours. If you want them gone, email us with roughly when you installed the app
+and we'll do what we can to find and delete them.</p>
+<p>To cancel a subscription, go to <strong>Settings &gt; [your name] &gt;
+Subscriptions</strong> on your iPhone. Deleting the app does not cancel
+it.</p>
+
+<h2>Children</h2>
+<p>Grim Scroller is not directed at children under 13, and we don't knowingly
+collect information from them. Because there are no accounts, we can't tell
+who a child is; if you believe a child's data was sent, email us and we'll
+handle it as described above.</p>
+
+<h2>Changes to this policy</h2>
+<p>If the app's behaviour changes in a way that affects your privacy, this page
+is updated and the date at the top changes with it. Important changes will
+also be mentioned in the app's release notes.</p>
+
+<h2>Contact</h2>
+<p>Questions about this policy or anything the app does:
+<a href="mailto:privacy@thejoblockapp.com">privacy@thejoblockapp.com</a>.</p>
+
+<footer>
+  <p>Grim Scroller is developed by Jack Flickinger.<br>
+  <a href="/grim-scroller/support">Support</a> ·
+  <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use</a> ·
+  Last updated 13 December 2026.</p>
+</footer>
+
+</div>
+</body>
+</html>
